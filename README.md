@@ -17,7 +17,7 @@
 
 - 📊 Iniciando minha carreira em **Análise de Dados**
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas**
-- ✅ Bootcamp de **Analista de Dados** concluído pela **TripleTen** (jan/2026 – ago/2026, certificado emitido em 12/11/2026)
+- ✅ Bootcamp de **Analista de Dados** concluído pela **TripleTen** (jan/2026 – nov/2026, certificado emitido em 12/11/2026)
 - 📗 **Excel intermediário**: fórmulas, tabelas dinâmicas e Power Query
 - 🔎 Em busca de oportunidades para aplicar dados na tomada de decisões de negócio
 
@@ -66,7 +66,7 @@
 
 - 📊 Starting my career in **Data Analysis**
 - 🎓 Studying **Systems Analysis and Development**
-- ✅ Completed the **Data Analyst bootcamp** at **TripleTen** (Jan 2026 – Aug 2026, certificate issued on 12/11/2026)
+- ✅ Completed the **Data Analyst bootcamp** at **TripleTen** (Jan 2026 – Nov 2026, certificate issued on 12/11/2026)
 - 📗 **Intermediate Excel**: formulas, pivot tables and Power Query
 - 🔎 Looking for opportunities to apply data to business decision-making
 
