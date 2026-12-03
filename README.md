@@ -27,6 +27,8 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
@@ -35,7 +37,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-**Também:** Matplotlib, Seaborn, Interface de Linha de Comandos (CLI), análise estatística, automação, previsões e predições, storytelling com dados.
+**Também:** PostgreSQL, Matplotlib, Seaborn, Statsmodels, testes A/B, Interface de Linha de Comandos (CLI), análise estatística, automação, modelos de classificação e clusterização, storytelling com dados.
 
 ### Formação
 
@@ -46,13 +48,12 @@
 
 ### Projetos
 
-> Os projetos do bootcamp estão sendo organizados e serão publicados aqui em breve.
-
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| _Em breve_ | _Projeto Integrado 1_ | Python, Pandas |
-| _Em breve_ | _Projeto Integrado 2_ | Python, SQL, Tableau |
-| _Em breve_ | _Projeto Final_ | Python, Pandas, Plotly |
+| [Análise SQL de Aplicativo de Leitura](https://github.com/CaioMoreiraDF/reading-app-sql-analysis) | Exploração de um banco PostgreSQL com 5 tabelas e 5 consultas de negócio | SQL, PostgreSQL |
+| [CallMeMaybe: Operadores Ineficientes](https://github.com/CaioMoreiraDF/callmemaybe-operator-efficiency) | 106 de 546 operadores avaliados identificados como ineficientes ([dashboard](https://public.tableau.com/app/profile/caio.moreira/viz/CallMeMaybeoperadoresineficientes/VisoGeral)) | Python, SciPy, Tableau |
+| [Model Fitness: Previsão de Churn](https://github.com/CaioMoreiraDF/gym-churn-prediction) | Previsão de cancelamento (recall de 82,3%) e segmentação de 4.000 clientes em 5 perfis | Python, Scikit-learn |
+| [Teste A/B: Sistema de Recomendação](https://github.com/CaioMoreiraDF/recommender-system-ab-test) | Auditoria do experimento e análise de funil; meta de +10% na conversão não atingida | Python, Statsmodels, Plotly |
 
 ### Contato
 
@@ -72,9 +73,9 @@
 
 ### Skills
 
-Python • Pandas • SciPy • Jupyter Notebook • Matplotlib • Seaborn • Plotly • Dash • SQL • Tableau • Excel (formulas, pivot tables, Power Query) • Git • GitHub • Command Line Interface (CLI)
+Python • Pandas • SciPy • NumPy • Scikit-learn • Statsmodels • PostgreSQL • Jupyter Notebook • Matplotlib • Seaborn • Plotly • Dash • SQL • Tableau • Excel (formulas, pivot tables, Power Query) • Git • GitHub • Command Line Interface (CLI)
 
-**Also:** statistical analysis, automation, forecasting and predictions, data storytelling.
+**Also:** statistical analysis, A/B testing, automation, classification and clustering, data storytelling.
 
 ### Education
 
@@ -85,7 +86,14 @@ Python • Pandas • SciPy • Jupyter Notebook • Matplotlib • Seaborn • 
 
 ### Projects
 
-> My bootcamp projects are being organized and will be published here soon.
+> Project documentation is in Portuguese, with an English summary in each README.
+
+| Project | Description | Tech |
+|---|---|---|
+| [Reading App SQL Analysis](https://github.com/CaioMoreiraDF/reading-app-sql-analysis) | Exploration of a 5-table PostgreSQL database with 5 business queries | SQL, PostgreSQL |
+| [CallMeMaybe: Inefficient Operators](https://github.com/CaioMoreiraDF/callmemaybe-operator-efficiency) | 106 of 546 evaluated operators flagged as inefficient ([dashboard](https://public.tableau.com/app/profile/caio.moreira/viz/CallMeMaybeoperadoresineficientes/VisoGeral)) | Python, SciPy, Tableau |
+| [Model Fitness: Churn Prediction](https://github.com/CaioMoreiraDF/gym-churn-prediction) | Churn prediction (82.3% recall) and segmentation of 4,000 customers into 5 profiles | Python, Scikit-learn |
+| [A/B Test: Recommender System](https://github.com/CaioMoreiraDF/recommender-system-ab-test) | Experiment audit and funnel analysis; the +10% conversion target was not met | Python, Statsmodels, Plotly |
 
 ### Contact
 
